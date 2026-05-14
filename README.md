@@ -1,12 +1,12 @@
 # Movie Recommendation System
 
-An AI-powered movie recommendation system that suggests similar movies based on user selection using Machine Learning techniques.
+An AI-powered Movie Recommendation System that suggests similar movies based on content similarity using Machine Learning techniques.
 
 ## Features
-- Movie recommendations based on similarity
-- Interactive Streamlit UI
+- Personalized movie recommendations
 - Content-based filtering
-- Fast recommendations using cosine similarity
+- Interactive Streamlit interface
+- Fast recommendation engine using cosine similarity
 
 ## Tech Stack
 - Python
